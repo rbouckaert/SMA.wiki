@@ -2,7 +2,7 @@
 Substitution Model Adequacy (SMA) is [BEAST2](http://beast2.org) package.
 If you have not already done so, you can get BEAST 2 from [here](http://beast2.org).
 
-To install TMA, it is easiest to start BEAUti (a program that is part of BEAST), and select the menu File/Manage packages. A package manager dialog pops up, that looks something like this:
+To install SMA, it is easiest to start BEAUti (a program that is part of BEAST), and select the menu File/Manage packages. A package manager dialog pops up, that looks something like this:
 
 ![Package Manager](https://github.com/rbouckaert/obama/raw/master/doc/packages.png)
 
